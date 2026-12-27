@@ -1,7 +1,8 @@
 name: Build Mania
 
 on:
-  push:
+ workflow_dispatch:
+ push:
     paths:
       - dependencies/**
       - SonicMania/**
